@@ -1,0 +1,85 @@
+--- SDN | threshold 90 | video 5 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 25320
+Download time: 217.022 seconds
+Average throughput: 0.001 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 90 | video 10 MB | repeat 1 ---
+Status: ok
+Downloaded bytes: 10485760
+Download time: 115.603 seconds
+Average throughput: 0.726 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 90 | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 2858352
+Download time: 301.693 seconds
+Average throughput: 0.076 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+
+2nd reading
+
+--- SDN | threshold 90 | video 5 MB | repeat 1 ---
+Status: ok
+Downloaded bytes: 5242880
+Download time: 147.178 seconds
+Average throughput: 0.285 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 90 | video 10 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 2603504
+Download time: 200.063 seconds
+Average throughput: 0.104 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 90 | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 24703832
+Download time: 274.867 seconds
+Average throughput: 0.719 Mbps
+Switched A->B: yes
+Switched during download: yes
+Final path: A
+
+3rd reading 
+
+--- SDN | threshold 90 | video 5 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 3384144
+Download time: 280.049 seconds
+Average throughput: 0.097 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 90 | video 10 MB | repeat 1 ---
+Status: ok
+Downloaded bytes: 10485760
+Download time: 168.207 seconds
+Average throughput: 0.499 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 90 | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 22228248
+Download time: 200.035 seconds
+Average throughput: 0.889 Mbps
+Switched A->B: yes
+Switched during download: yes
+Final path: A

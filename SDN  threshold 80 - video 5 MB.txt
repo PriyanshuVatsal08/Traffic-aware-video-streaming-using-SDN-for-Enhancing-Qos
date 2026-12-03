@@ -1,0 +1,85 @@
+--- SDN | threshold 80 | video 5 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 605264
+Download time: 228.324 seconds
+Average throughput: 0.021 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 80 | video 10 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 10301072
+Download time: 219.095 seconds
+Average throughput: 0.376 Mbps
+Switched A->B: yes
+Switched during download: yes
+Final path: A
+
+--- SDN | threshold 80 | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 3514296
+Download time: 305.444 seconds
+Average throughput: 0.092 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+2nd reading
+
+--- SDN | threshold 80 | video 5 MB | repeat 1 ---
+Status: ok
+Downloaded bytes: 5242880
+Download time: 164.130 seconds
+Average throughput: 0.256 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 80 | video 10 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 975952
+Download time: 201.855 seconds
+Average throughput: 0.039 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 80 | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 12621480
+Download time: 279.190 seconds
+Average throughput: 0.362 Mbps
+Switched A->B: yes
+Switched during download: yes
+Final path: A
+
+
+3rd reading 
+
+--- SDN | threshold 80 | video 5 MB | repeat 1 ---
+Status: ok
+Downloaded bytes: 5242880
+Download time: 62.167 seconds
+Average throughput: 0.675 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 80 | video 10 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 1090848
+Download time: 257.345 seconds
+Average throughput: 0.034 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- SDN | threshold 80 | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 16394968
+Download time: 265.597 seconds
+Average throughput: 0.494 Mbps
+Switched A->B: yes
+Switched during download: yes
+Final path: B

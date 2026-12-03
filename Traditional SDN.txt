@@ -1,0 +1,85 @@
+--- TRADITIONAL_SDN | threshold none | video 5 MB | repeat 1 ---
+Status: ok
+Downloaded bytes: 5242880
+Download time: 183.230 seconds
+Average throughput: 0.229 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- TRADITIONAL_SDN | threshold none | video 10 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 1379944
+Download time: 262.199 seconds
+Average throughput: 0.042 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- TRADITIONAL_SDN | threshold none | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 10940416
+Download time: 237.311 seconds
+Average throughput: 0.369 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+2nd reading 
+
+--- TRADITIONAL_SDN | threshold none | video 5 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 1096136
+Download time: 210.565 seconds
+Average throughput: 0.042 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- TRADITIONAL_SDN | threshold none | video 10 MB | repeat 1 ---
+Status: ok
+Downloaded bytes: 10485760
+Download time: 107.464 seconds
+Average throughput: 0.781 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- TRADITIONAL_SDN | threshold none | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 21427432
+Download time: 219.291 seconds
+Average throughput: 0.782 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+
+3rd reading
+
+--- TRADITIONAL_SDN | threshold none | video 5 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 4263856
+Download time: 222.228 seconds
+Average throughput: 0.153 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- TRADITIONAL_SDN | threshold none | video 10 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 852872
+Download time: 205.329 seconds
+Average throughput: 0.033 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
+
+--- TRADITIONAL_SDN | threshold none | video 100 MB | repeat 1 ---
+Status: timeout
+Downloaded bytes: 16181400
+Download time: 227.385 seconds
+Average throughput: 0.569 Mbps
+Switched A->B: no
+Switched during download: no
+Final path: A
