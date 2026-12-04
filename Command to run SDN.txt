@@ -1,0 +1,27 @@
+Default:-
+
+sudo mn -c
+sudo ./run.sh --network default --sizes 5 10 100 --timeout 200 --out results_default
+cat results_default/report.txt
+
+
+Traditional:-
+
+sudo mn -c
+sudo ./run.sh --network traditional_sdn --sizes 5 10 100 --timeout 200 --out results_traditional_sdn
+cat results_traditional_sdn/report.txt
+
+
+MySDN:-
+
+sudo mn -c
+sudo ./run.sh --network sdn --thresholds 70 --sizes 5 10 100 --timeout 200 --out results_sdn_70
+cat results_sdn_70/report.txt
+
+sudo mn -c
+sudo ./run.sh --network sdn --thresholds 80 --sizes 5 10 100 --timeout 200 --out results_sdn_80
+cat results_sdn_80/report.txt
+
+sudo mn -c
+sudo ./run.sh --network sdn --thresholds 90 --sizes 5 10 100 --timeout 200 --out results_sdn_90
+cat results_sdn_90/report.txt
